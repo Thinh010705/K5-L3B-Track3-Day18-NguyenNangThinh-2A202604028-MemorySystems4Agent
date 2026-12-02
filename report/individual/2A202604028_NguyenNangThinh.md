@@ -5,7 +5,7 @@
 - Họ tên: Nguyễn Năng Thịnh
 - MSSV: 2A202604028
 - Link repo: https://github.com/Thinh010705/K5-L3B-Track3-Day18-NguyenNangThinh-2A202604028-MemorySystems4Agent
-- Commit code đã chạy:
+- Commit code đã chạy: 08c526478873654e6d1016ab3a71903a2981a354
 - Python, hệ điều hành, lệnh cài đặt và chạy: Python 3.12.4, macOS/Darwin 27.0.0 arm64, pytest 8.4.2. Lần này dùng Python có sẵn, chưa tạo `.venv`. Pytest toàn cục tự nạp plugin cần socket, nên chạy offline với `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1`. `python3 lab/tools/check_frozen.py`; `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python3 lab/tools/test_lab.py -q`; `python3 lab/src/benchmark.py`. Demo live B3 dùng `LLM_PROVIDER=openai LLM_MODEL=gpt-6-luna LAB_FORCE_OFFLINE=0 python3 lab/tests/student/live_bonus_demo.py` với API key trong biến môi trường, không ghi key vào lệnh hoặc log.
 
 ## Thiết kế CP1–CP3

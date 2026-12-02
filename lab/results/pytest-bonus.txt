@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.4, pytest-8.4.2, pluggy-1.6.0 -- /opt/anaconda3/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/nguyennangthinh/Downloads/K5-L3B-Track3-Day18-NguyenNangThinh-2A202604028-MemorySystems4Agent
+configfile: lab/config/pytest.ini
+collecting ... collected 4 items
+
+lab/tests/student/test_bonus.py::test_confidence_threshold_changes_which_fact_is_persisted PASSED [ 25%]
+lab/tests/student/test_bonus.py::test_memory_decay_expires_idle_fact_across_restart PASSED [ 50%]
+lab/tests/student/test_bonus.py::test_reasserting_fact_refreshes_decay_clock PASSED [ 75%]
+lab/tests/student/test_bonus.py::test_live_route_sends_thread_history_and_profile_to_model PASSED [100%]
+
+============================== 4 passed in 0.03s ===============================

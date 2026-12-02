@@ -1,0 +1,8 @@
+Provider: openai; model: gpt-6-luna
+Synthetic demo: two calls per live agent; no real user data.
+| Agent | Mode | Recall | Agent tokens | Prompt tokens | Profile bytes | Response |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| Baseline | Offline | 0.00 | 37 | 21 | 0 | Mình chưa có thông tin đó trong thread này. |
+| Baseline | Live | 0.00 | 67 | 21 | 0 | Mình chưa biết tên bạn hay nơi bạn đang sống — bạn chưa chia sẻ thông tin đó trong cuộc trò chuyện này. |
+| Advanced | Offline | 1.00 | 35 | 45 | 49 | Tên: Lan Anh; Nơi ở hiện tại: Huế |
+| Advanced | Live | 1.00 | 44 | 135 | 49 | Bạn tên là Lan Anh và đang sống ở Huế. |
